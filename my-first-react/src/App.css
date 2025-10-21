@@ -1,0 +1,36 @@
+body {
+  background-color: hsl(224, 100%, 17%);
+  color: hsl(0, 0%, 100%);
+}
+a {
+  color: hsl(208, 100%, 97%);
+}
+button {
+  background-color: hsl(240, 100%, 81%);
+  color: hsl(36, 100%, 84%);
+  border-radius: 5px;
+  padding: 1.5em;
+}
+.heade {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(240, 100%, 82%);
+  display: flex;
+  justify-content: baseline;
+}
+.Memo {
+  display: grid;
+  margin-top: 15px;
+  grid-template-columns: 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px;
+  gap: 5px;
+}
+.Memo input {
+  width: 95%;
+  height: 30%;
+}
+.memo-output {
+  grid-row-start: 1;
+}
+.Memo button {
+  grid-column-start: 3;
+}
