@@ -13,7 +13,7 @@ import {
 const Search = () => <input placeholder="Search" />;
 const Header = () => {
   return (
-    <div className="heade">
+    <div className="header">
       <h1 style={{ marginRight: 10, marginLeft: 10 }}>Zdravim</h1>
       <Search />
       <ul style={{}}>
